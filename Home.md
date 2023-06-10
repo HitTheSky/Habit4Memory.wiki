@@ -1,8 +1,8 @@
 ## Welcome to the Habit4Memory wiki!
 
-* Power Controller 
+* [[Power Controller]]
 
-* CCS 
+* [[CCS]]
 
-* Script 
+* [[Script for memories]]
 
